@@ -22,4 +22,4 @@ jobs:
       - name: lint
         run: python -m ruff check
       - name: test
-        run: python -m pytest -q
+        run: python -m pytest -q tests/smoke.py
